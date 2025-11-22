@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Survey Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card" id="card">
+
+  <h2 class="title">User Experience Survey</h2>
+
+<form action="https://formsubmit.co/rishisuryavanshi2004@gmail.com" method="post">
+
+    <!-- Auto Response Setup -->
+    <input type="hidden" name="_subject" value="New Survey Submitted!">
+    <input type="hidden" name="_captcha" value="false">
+
+    <div class="field">
+      <label>Name</label>
+      <input type="text" name="Name" placeholder="Enter your name" required>
+    </div>
+
+    <div class="field">
+      <label>Email</label>
+      <input type="email" name="Email" placeholder="Enter your email" required>
+    </div>
+
+    <div class="field">
+      <label>Age</label>
+      <input type="number" name="Age" placeholder="Enter your age">
+    </div>
+
+    <div class="field">
+      <label>How did you find us?</label>
+      <select name="Found us from" required>
+        <option disabled selected>Select one</option>
+        <option>Facebook</option>
+        <option>Instagram</option>
+        <option>YouTube</option>
+        <option>Friend</option>
+        <option>Other</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label>Rate Our Service</label>
+      <select name="Rating" required>
+        <option disabled selected>Select rating</option>
+        <option>⭐⭐⭐⭐⭐ Excellent</option>
+        <option>⭐⭐⭐⭐ Good</option>
+        <option>⭐⭐⭐ Average</option>
+        <option>⭐⭐ Poor</option>
+        <option>⭐ Very Poor</option>
+      </select>
+    </div>
+
+    <button class="btn">Submit Survey</button>
+
+  </form>
+
+</div>
+
+</body>
+</html>

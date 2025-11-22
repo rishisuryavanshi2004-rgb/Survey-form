@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  height: 100vh;
+  background: linear-gradient(130deg, #5f00ff, #00c3ff, #ff00aa);
+  background-size: 400% 400%;
+  animation: animateBg 10s infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@keyframes animateBg {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.card {
+  width: 420px;
+  padding: 35px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3),
+              0 0 30px rgba(255, 255, 255, 0.3);
+  border: 1px solid rgba(255,255,255,0.3);
+  transition: transform 0.2s ease;
+  transform-style: preserve-3d;
+}
+.title {
+  text-align: center;
+  color: #fff;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+.field label {
+  color: #8e1616;
+  display: block;
+  margin-bottom: 5px;
+  font-size: 15px;
+}
+input, select {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.2);
+  outline: none;
+  color: #fff;
+  margin-bottom: 15px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+input:focus, select:focus {
+  background: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 12px #fff;
+  transform: scale(1.03);
+}
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 14px;
+  font-size: 16px;
+  background: linear-gradient(135deg, #ff00aa, #6200ff);
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 600;
+}
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #fff;
+}
+select option {
+  background: #ffffff;
+  color: #000;
+  font-weight: 500;
+}
+select option[value="Instagram"] {
+  color: #e1306c;
+}
+select option[value="Facebook"] {
+  color: #1877f2;
+}
+select option[value="YouTube"] {
+  color: #ff0000;
+}
+select option[value="Friend"] {
+  color: #00c851;
+}
+select option[value="Other"] {
+  color: #ffbb33;
+}
